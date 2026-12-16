@@ -1,0 +1,111 @@
+# EXPERIMENT 7
+mkdir GitExperiment7
+cd GitExperiment7
+git init
+echo "Release ready source code" > app.txt
+git add app.txt
+git commit -m "Initial release version"
+git tag v1.0
+git tag
+git show v1.0
+git archive --format zip --output Release-v1.0.zip v1.0
+ls
+unzip -l Release-v1.0.zip
+cd ..
+
+# EXPERIMENT 8
+mkdir GitExperiment8
+cd GitExperiment8
+git init
+echo "Initial project content" > base.txt
+git add base.txt
+git commit -m "Initial commit"
+git branch source-branch
+git checkout source-branch
+echo "Login feature added" > login.txt
+git add login.txt
+git commit -m "Added login feature"
+echo "Registration feature added" > registration.txt
+git add registration.txt
+git commit -m "Added registration feature"
+echo "Password reset feature added" > password.txt
+git add password.txt
+git commit -m "Added password reset feature"
+git log --oneline
+git checkout master
+git cherry-pick <commit2-id>^..<commit3-id>
+git log --oneline
+git status
+ls
+cd ..
+
+# EXPERIMENT 9
+mkdir GitExperiment9
+cd GitExperiment9
+git init
+echo "Initial project content" > project.txt
+git add project.txt
+git commit -m "Initial project commit"
+git log --oneline
+git show <commit-id>
+git show --no-patch --format=fuller <commit-id>
+cd ..
+
+# EXPERIMENT 10
+mkdir GitExperiment10
+cd GitExperiment10
+git init
+git config user.name "JohnDoe"
+git config user.email "johndoe@example.com"
+echo "Sample project content" > project.txt
+git add project.txt
+GIT_AUTHOR_DATE="2025-06-15 10:00:00" GIT_COMMITTER_DATE="2025-06-15 10:00:00" git commit -m "Initial project commit"
+git log --author="JohnDoe" --since="2025-01-01" --until="2025-12-31 23:59:59"
+cd ..
+
+# EXPERIMENT 11
+mkdir GitExperiment11
+cd GitExperiment11
+git init
+echo "Initial project content" > project.txt
+git add project.txt
+git commit -m "Initial project commit"
+echo "Login feature" > login.txt
+git add login.txt
+git commit -m "Added login feature"
+echo "Registration feature" > register.txt
+git add register.txt
+git commit -m "Added registration feature"
+echo "User profile" > profile.txt
+git add profile.txt
+git commit -m "Added user profile"
+echo "Dashboard feature" > dashboard.txt
+git add dashboard.txt
+git commit -m "Added dashboard feature"
+echo "Payment feature" > payment.txt
+git add payment.txt
+git commit -m "Added payment feature"
+echo "Logout feature" > logout.txt
+git add logout.txt
+git commit -m "Added logout feature"
+git log -5
+cd ..
+
+# EXPERIMENT 12
+mkdir Experiment12
+cd Experiment12
+git init
+echo "Hello World" > file1.txt
+git add file1.txt
+git commit -m "Commit 1"
+echo "This is second file" > file2.txt
+git add file2.txt
+git commit -m "Commit 2"
+echo "This is third file" > file3.txt
+git add file3.txt
+git commit -m "Commit 3"
+git log --oneline
+git revert --no-edit <commit-id>
+git log --oneline
+git status
+cd ..
